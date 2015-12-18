@@ -15,3 +15,13 @@ IMAGE
 Changes to the document are automatically shown in the preview window. To save the document as HTML file, click on `File->Export HTML` and choose a filename (usually, `index.html`). It is recommended to save the HTML document in the same folder as the original markdown file.
 
 ## How To Embed The Documentation
+
+Documentation can be easily embedded into existing plugins. To accomplish this
+
+- open the [vmm-documentation.vrlp]() file
+- select the folder that contains the `index.md` file in the `ZipHelpFolder` component
+- choose the source plugin (plugin without documentation) and the destination plugin (plugin with documentation)
+- click on the `invoke` button in the `PluginContentAdder`component to create the plugin with documentation
+
+
+
