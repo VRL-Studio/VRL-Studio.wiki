@@ -20,8 +20,11 @@ Documentation can be easily embedded into existing plugins. To accomplish this
 
 - open the [vmm-documentation.vrlp]() file
 - select the folder that contains the `index.md` file in the `ZipHelpFolder` component
+
+<img src="https://farm6.staticflickr.com/5718/23536020750_03e664500f_n.jpg" width="320" height="216" alt="vrl-plugin-doc-05">
+
 - choose the source plugin (plugin without documentation) and the destination plugin (plugin with documentation)
 - click on the `invoke` button in the `PluginContentAdder`component to create the plugin with documentation
 
-
+<img src="https://farm1.staticflickr.com/743/23204920963_0e2761c314_n.jpg" width="320" height="216" alt="vrl-plugin-doc-06">
 
