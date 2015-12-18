@@ -10,7 +10,7 @@ It is recommended to create the documentation with the [VMM](https://github.com/
 
 To open the VMM editor, click on `Tools->VMM-Editor`. Download and unpack the [documentation template](http://mihosoft.eu/wp-content/uploads/2015/12/vrl-doc-template.zip). Now open the index.md file in the template folder. The VMM-Editor should show the following document:
 
-<img src="https://farm6.staticflickr.com/5772/23748871371_cb2718044d_n.jpg" width="320" height="219" alt="vrl-plugin-doc-03">
+<img src="https://farm6.staticflickr.com/5772/23748871371_cb2718044d_z.jpg" width="640" height="435" alt="vrl-plugin-doc-03">
 
 Changes to the document are automatically shown in the preview window. To save the document as HTML file, click on `File->Export HTML` and choose a filename (usually, `index.html`). It is recommended to save the HTML document in the same folder as the original markdown file.
 
