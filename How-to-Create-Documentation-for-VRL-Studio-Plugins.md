@@ -6,9 +6,9 @@ Just like any software, VRL-Studio plugins should contain documentation that exp
 
 ## How to Create the Documentation
 
-It is recommended to create the documentation with the [VMM](https://github.com/miho/VMM) editor. To install the editor, open the [vmm-documentation.vrlp]() project. If the VMM project was not previously installed VRL-Studio has to be restarted. In this case, open the project again.
+It is recommended to create the documentation with the [VMM](https://github.com/miho/VMM) editor.
 
-To open the VMM editor, click on `Tools->VMM-Editor`. Download and unpack the [documentation template](). Now open the index.md file in the template folder. The VMM-Editor should show the following document:
+To open the VMM editor, click on `Tools->VMM-Editor`. Download and unpack the [documentation template](http://mihosoft.eu/wp-content/uploads/2015/12/vrl-doc-template.zip). Now open the index.md file in the template folder. The VMM-Editor should show the following document:
 
 <img src="https://farm6.staticflickr.com/5772/23748871371_cb2718044d_n.jpg" width="320" height="219" alt="vrl-plugin-doc-03">
 
@@ -18,7 +18,7 @@ Changes to the document are automatically shown in the preview window. To save t
 
 Documentation can be easily embedded into existing plugins. To accomplish this
 
-- open the [vmm-documentation.vrlp]() file
+- open the [vmm-documentation.vrlp](http://mihosoft.eu/wp-content/uploads/2015/12/vmm-documentation.vrlp) file
 - select the folder that contains the `index.md` file in the `ZipHelpFolder` component
 
 <img src="https://farm6.staticflickr.com/5718/23536020750_03e664500f_n.jpg" width="320" height="216" alt="vrl-plugin-doc-05">
