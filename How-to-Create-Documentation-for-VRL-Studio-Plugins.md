@@ -28,3 +28,4 @@ Documentation can be easily embedded into existing plugins. To accomplish this
 
 <img src="https://farm1.staticflickr.com/743/23204920963_0e2761c314_n.jpg" width="320" height="216" alt="vrl-plugin-doc-06">
 
+Well done! The plugin is ready for installation.
