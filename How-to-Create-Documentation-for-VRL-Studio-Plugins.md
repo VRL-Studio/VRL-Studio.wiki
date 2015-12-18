@@ -12,4 +12,6 @@ To open the VMM editor, click on `Tools->VMM-Editor` and create a new `index.md`
 
 <img src="https://farm1.staticflickr.com/613/23804479316_6d156f946b_n.jpg" width="320" height="209" alt="vrl-plugin-doc-03"> <img src="https://farm6.staticflickr.com/5628/23534888990_e990757673_n.jpg" width="320" height="209" alt="vrl-plugin-doc-04">
 
+To add images, add the desired image files to the `help` folder (e.g., `help/resources/img`) and clik on 
+
 ## How To Embed The Documentation
